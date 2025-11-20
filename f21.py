@@ -1,0 +1,5 @@
+szam1:int = int(input('írj be az első számot: '))
+szam2:int = int(input('írj be a második számot: '))
+if szam1 > szam2: print(f'{szam1} > {szam2}')
+elif szam1 < szam2: print(f'{szam1} < {szam2}')
+else: print(f'{szam1} == {szam2}')
